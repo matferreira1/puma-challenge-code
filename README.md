@@ -106,8 +106,6 @@ Optei por uma arquitetura simples e direta: uma API RESTful em Node.js que conso
 
 A limitação de 5 favoritos foi proposital para simular um cenário real onde recursos são limitados. O sistema de estrelas adiciona uma camada extra de organização sem complicar demais a UX.
 
----
 
-*Feito com ❤️ para o processo seletivo PUMA*
 
 
